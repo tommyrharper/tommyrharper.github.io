@@ -1,0 +1,8 @@
+# Lists this site in LifeOS. GitHub Pages still builds and hosts it.
+contract = 1
+id   = "website"
+name = "tommyrharper.github.io"
+repo = "https://github.com/tommyrharper/tommyrharper.github.io"
+
+[ui]
+url = "https://tommyrharper.github.io/"
