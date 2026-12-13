@@ -70,7 +70,7 @@ date_format = "%b %-d, %Y"
 toc = true # show table-of-contents
 code_copy = true # show copy button in code block
 comment = false # enable comment
-math = true # enable formula rendering with KaTeX
+math = false # KaTeX on every page otherwise; a page with formulas sets `[extra] math = true`
 mermaid = false # enable chart rendering with Mermaid
 outdated_alert = false # show outdate alert after certain days
 outdated_alert_days = 120
